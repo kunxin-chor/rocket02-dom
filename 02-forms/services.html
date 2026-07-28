@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type="checkbox"] {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Hotel Services</h1>
+    <input type="checkbox" name="services" value="laundry" /><label>Laundry ($50)</label>
+    <input type="checkbox" name="services" value="morning-call" /><label>Morning Call ($10)</label>
+    <input type="checkbox" name="services" value="special-bath" /><label>Special Bath ($5)</label>
+    <input type="checkbox" name="services" value="room-service-dinner" /><label>Room Service Dinner ($100)</label>
+
+    <h1>Country</h1>
+    <select id="countrySelect">
+        <option value="sg">Singapore</option>
+        <option value="my">Malaysia</option>
+        <option value="in">Indonesia</option>
+    </select>
+
+    <div>
+        <button id="calculateBtn">Calculate</button>
+    </div>
+    <script src="services.js"></script>
+</body>
+
+</html>

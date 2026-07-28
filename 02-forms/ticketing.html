@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .day-radio:checked {
+            accent-color: purple;
+        }
+
+        #output {
+            border: 1px solid black;
+            padding: 10px;
+            display: none;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Ticket Purchase System</h1>
+    <h2>Weekday Pricing</h2>
+    <ul>
+        <li>Adult: $10 per pax</li>
+        <li>Children: $6 per pax</li>
+    </ul>
+    <h2>Weekend Pricing</h2>
+    <ul>
+        <li>Adult: $15 per pax</li>
+        <li>Children: $12 per pax</li>
+    </ul>
+    <h2>Public Holiday Pricing</h2>
+    <ul>
+        <li>Adult: $20 per pax</li>
+        <li>Children: $14 per pax</li>
+    </ul>
+    <div>
+        <label>Adult Ticket:</label>
+        <input type="number" id="adultTicketInput" />
+    </div>
+    <div>
+        <label>Children Ticket:</label>
+        <input type="number" id="childrenTicketInput" />
+    </div>
+    <div>
+        <input type="radio" name="day" value="weekday" class="day-radio" checked/>
+        <label>Weekday</label>
+
+        <input type="radio" name="day" value="weekend" class="day-radio" />
+        <label>Weekend</label>
+
+        <input type="radio" name="day" value="public-holiday" class="day-radio" />
+        <label>Public Holiday</label>
+    </div>
+    <div id="output">
+
+    </div>
+    <button id="buyBtn">Buy</button>
+    <script src="ticketing.js"></script>
+</body>
+
+</html>
