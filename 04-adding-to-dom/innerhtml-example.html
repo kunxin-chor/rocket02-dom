@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="addBtn">Add Random Number</button>
+    <ul id="numberList">
+        <li>99</li>
+        <li>101</li>
+        <li>202</li>
+    </ul>
+    <script>
+        const button = document.querySelector("#addBtn");
+        button.addEventListener("click", function(){
+            const randomNumber = Math.floor(Math.random() * 10000) + 1;
+            const numberList = document.querySelector("#numberList");
+            // whenever the .innerHTML changes, that DOM element is re-created 
+            // and the browser will re-render it
+            numberList.innerHTML += `<li>${randomNumber}</li>`
+        })
+    </script>
+</body>
+</html>

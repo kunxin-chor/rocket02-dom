@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="addBtn">Add Random Number</button>
+    <ul id="numberList">
+
+    </ul>
+    <script>
+        document.querySelector("#addBtn").addEventListener("click", function(){
+            // 1. we need to create the element that we want to add to the DOM
+            const newElement = document.createElement("li");  // --> <li></li>
+
+            // 2. fill in the innerHTML of the new welement --> <li><random
+            newElement.innerHTML = Math.floor(Math.random() * 10000) + 1;
+
+            // 3. select the element that we will add the new element into
+            const numberList = document.querySelector("#numberList");
+            // add the <li> as the last child inside the ul#numberList
+            numberList.appendChild(newElement);
+
+        })
+    </script>
+</body>
+</html>
