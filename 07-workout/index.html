@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <div class="container">
+        <h1>Workouts Done</h1>
+        <ul class="list-group" id="workoutList">
+
+        </ul>
+
+        <hr/>
+
+        <h2>Record New Workout</h2>
+        <div>
+            <label class="form-label">Exercise</label>
+            <input type="text" id="exercise" class="form-control"/>
+        </div>
+        <div>
+            <label class="form-label">Duration</label>
+            <input type="text" id="duration" class="form-control"/>
+        </div>
+        <div>
+            <label class="form-label">Intensity</label>
+            <input type="radio" name="intensity" value="low"/><label>Low</label>
+            <input type="radio" name="intensity" value="medium"/><label>Medium</label>
+            <input type="radio" name="intensity" value="high"/><label>High</label>
+        </div>
+        <button class="btn btn-primary btn-sm mt-2" id="createBtn">Create</button>    
+    </div>
+    <!-- data.js : all data manipulation functions  -->
+    <script src="data.js"></script>
+
+    <!-- script.js all the UI/UX stuff -->
+     <script src="script.js"></script>
+  </body>
+</html>
